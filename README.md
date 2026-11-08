@@ -59,3 +59,10 @@ Copyright © 2026 GoStudios. All rights reserved.
 Provided for educational and personal use; redistribution or commercial use requires permission.
 
 **GoConsoleOS™** and the **GoConsoleOS logo** are trademarks of GoStudios. Gmail and Google are trademarks of Google LLC.
+
+---
+
+## OpenCode
+
+This repository is maintained with [OpenCode](https://opencode.ai).
+Hub: https://gostudios-real.github.io/
